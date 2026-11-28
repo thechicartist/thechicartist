@@ -211,7 +211,7 @@ function paintingProduct(id, names) {
     details: number === 2
       ? "A beautiful Floral Mother's Day greeting card, hand-painted with watercolors. Size: 5 × 7 inches. All Greeting cards come with a blank interior and a white envelope."
       : `${name} is an original hand-painted watercolor, available as an unframed painting or as a greeting card.`,
-    soldOut: false
+    soldOut: true
   };
 }
 
